@@ -1,0 +1,57 @@
+.vortex-header {
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    align-items: center;
+    padding: 0 40px;
+    border-bottom: 1px solid rgb(255, 143, 63);
+}
+
+.user-info h3 {
+    font-size: 1.1rem;
+    margin-bottom: 3px;
+}
+
+.user-info p {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: rgb(255, 168, 106);
+}
+
+.destaque {
+    color: rgb(255, 143, 63);
+}
+
+.badge {
+    background-color: transparent;
+    color: rgb(245, 169, 93);
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid rgb(245, 169, 93);
+    font-size: 11px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+.notificacoes {
+    background: transparent;
+    border: none;
+    color: rgb(255, 143, 63);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: color 0.2s;
+
+    &:hover {
+        color: rgb(232, 81, 0);
+    }
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}

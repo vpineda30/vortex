@@ -1,0 +1,31 @@
+.vortex-sidebar {
+    width: 250px;
+    height: 105vh;
+    border-right: 1px solid rgb(57, 57, 57);
+    padding: 20px;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    color: rgb(255, 143, 63);
+    margin-bottom: 40px;
+    font-size: 1.5rem;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    gap: 12px;
+    padding: 12px;
+    color: rgb(175, 175, 175);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.nav-item.active {
+    background-color: rgb(44, 44, 44);
+    color: aliceblue;
+}
