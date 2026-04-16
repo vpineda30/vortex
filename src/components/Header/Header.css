@@ -4,7 +4,7 @@
     height: 80px;
     align-items: center;
     padding: 0 40px;
-    border-bottom: 1px solid rgb(255, 143, 63);
+    border-bottom: 1px solid rgb(255, 204, 63);
 }
 
 .user-info h3 {
@@ -15,19 +15,39 @@
 .user-info p {
     font-size: 0.75rem;
     font-weight: 500;
-    color: rgb(255, 168, 106);
+    color: rgb(255, 204, 63);
 }
 
 .destaque {
-    color: rgb(255, 143, 63);
+    color: rgb(255, 204, 63);
+}
+
+.search-bar {
+  background: #2a2a2a;
+  display: flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 8px;
+  gap: 10px;
+  width: 450px;
+  border: 1px solid transparent;
+  transition: 0.3s;
+}
+
+.search-bar input {
+  background: transparent;
+  border: none;
+  color: rgb(199, 199, 199);
+  outline: none;
+  width: 100%;
 }
 
 .badge {
     background-color: transparent;
-    color: rgb(245, 169, 93);
+    color: rgb(255, 204, 63);
     padding: 6px 14px;
     border-radius: 20px;
-    border: 1px solid rgb(245, 169, 93);
+    border: 1px solid rgb(255, 204, 63);
     font-size: 11px;
     font-weight: bold;
     display: flex;
@@ -39,14 +59,14 @@
 .notificacoes {
     background: transparent;
     border: none;
-    color: rgb(255, 143, 63);
+    color: rgb(255, 204, 63);
     cursor: pointer;
     display: flex;
     align-items: center;
     transition: color 0.2s;
 
     &:hover {
-        color: rgb(232, 81, 0);
+        color: rgb(255, 204, 63);
     }
 }
 

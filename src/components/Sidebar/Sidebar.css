@@ -8,15 +8,18 @@
 .logo {
     display: flex;
     justify-content: center;
-    color: rgb(255, 143, 63);
-    margin-bottom: 40px;
+    align-items: center;
+    color: rgb(255, 204, 63);
+    margin-bottom: 40px;    
     font-size: 1.5rem;
+    gap: 5px;
 }
 
 .nav-item {
     display: flex;
     align-items: center;
     font-size: 13px;
+    font-weight: 550;
     gap: 12px;
     padding: 12px;
     color: rgb(175, 175, 175);
@@ -26,6 +29,6 @@
 }
 
 .nav-item.active {
-    background-color: rgb(44, 44, 44);
-    color: aliceblue;
+    background-color: rgb(255, 204, 63);
+    color: rgb(88, 67, 10);
 }

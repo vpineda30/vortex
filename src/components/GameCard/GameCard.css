@@ -8,7 +8,7 @@
 
 .vortex-card:hover {
     transform: translateY(-3px);
-    border-color: rgb(255, 143, 63);
+    border-color: rgb(255, 204, 63);
 }
 
 .card-img {
@@ -32,13 +32,13 @@
 .play-btn {
     width: 100%;
     padding: 10px;
-    background: rgb(255, 143, 63);
-    color: rgb(139, 58, 0);
+    background: rgb(255, 204, 63);
+    color: rgb(88, 67, 10);
     border: none;
     border-radius: 8px;
     cursor: pointer;
     display: flex;
-    font-weight: 600;
+    font-weight: 550;
     align-items: center;
     justify-content: center;
     gap: 8px;
